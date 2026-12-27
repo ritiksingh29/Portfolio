@@ -291,3 +291,27 @@
     }
   }
 }
+
+// Experience & Education (added Dec 2026) - same look as About/Projects
+.experience {
+  background: #fff;
+  &.education { background: rgb(250, 250, 250); }
+  &__content { max-width: 110rem; margin: 0 auto; }
+  &__row {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    grid-gap: 5rem;
+    padding: 4.5rem 0;
+    border-bottom: 1px solid #e6e6e6;
+    &:first-child { padding-top: 0; }
+    &:last-child { border-bottom: 0; padding-bottom: 0; }
+    @include respond(tab-port) { grid-template-columns: 1fr; grid-gap: 2rem; }
+    &-title { font-weight: 700; font-size: 2.4rem; margin-bottom: 1rem; color: #111; }
+    &-org { font-size: 1.8rem; font-weight: 600; color: $themeClrPrimary; margin-bottom: 1.5rem; line-height: 1.5; }
+    &-date { display: inline-block; padding: .6rem 1.4rem; font-size: 1.4rem; font-weight: 600; color: #777; background: rgba(#999, .2); border-radius: $commonBorderRadius; }
+    &-points { list-style: none; li { position: relative; padding-left: 2.2rem; font-size: 1.8rem; color: grey; line-height: 1.7; margin-bottom: 1rem;
+      &::before { content: ""; position: absolute; left: 0; top: 1.15rem; width: .8rem; height: .8rem; border-radius: 50%; background: $themeClrPrimary; } } }
+  }
+  &__tags { margin-top: 1.5rem; .skills__skill { font-size: 1.4rem; padding: .7rem 1.4rem; } }
+}
+.projects__row-content .btn + .btn { margin-top: 1.5rem; }

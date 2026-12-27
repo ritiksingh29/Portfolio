@@ -781,19 +781,20 @@ textarea {
     opacity: 0;
     top: 27px; } }
 
-/* ===== Added Dec 2026: Experience / Education timeline ===== */
-.hero-now{margin-top:1.5rem}
-.experience{background:#fafafa}
-.timeline{max-width:90rem;margin:0 auto;border-left:3px solid #0062b9;padding-left:3rem}
-.timeline__item{position:relative;background:#fff;border-radius:8px;box-shadow:0 4px 16px rgba(0,0,0,.08);padding:2.4rem 2.8rem;margin-bottom:3rem}
-.timeline__item::before{content:"";position:absolute;left:-4.15rem;top:2.8rem;width:1.6rem;height:1.6rem;border-radius:50%;background:#0062b9;border:3px solid #fff;box-shadow:0 0 0 2px #0062b9}
-.timeline__head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:1rem}
-.timeline__role{font-size:2.1rem;font-weight:700;color:#111}
-.timeline__date{font-size:1.5rem;font-weight:600;color:#0062b9}
-.timeline__org{font-size:1.6rem;color:#555;margin:.6rem 0 1rem}
-.timeline__points{padding-left:2rem}
-.timeline__points li{font-size:1.6rem;line-height:1.7;color:#333;margin-bottom:.6rem}
-@media only screen and (max-width:37.5em){.timeline{padding-left:2rem}.timeline__item{padding:1.8rem}.timeline__item::before{left:-3.15rem}.timeline__role{font-size:1.8rem}}
-.projects__row-content .btn + .btn{margin-left:1.5rem}
-@media only screen and (max-width:37.5em){.projects__row-content .btn + .btn{margin-left:0;margin-top:1.5rem}}
-.timeline__points{list-style:disc}
+/* Experience & Education (added Dec 2026) - same look as About/Projects */
+.experience{background:#fff}
+.experience.education{background:#fafafa}
+.experience__content{max-width:110rem;margin:0 auto}
+.experience__row{display:grid;grid-template-columns:1fr 1.6fr;grid-gap:5rem;padding:4.5rem 0;border-bottom:1px solid #e6e6e6}
+.experience__row:first-child{padding-top:0}
+.experience__row:last-child{border-bottom:0;padding-bottom:0}
+.experience__row-title{font-weight:700;font-size:2.4rem;margin-bottom:1rem;color:#111}
+.experience__row-org{font-size:1.8rem;font-weight:600;color:#0062b9;margin-bottom:1.5rem;line-height:1.5}
+.experience__row-date{display:inline-block;padding:.6rem 1.4rem;font-size:1.4rem;font-weight:600;color:#777;background:rgba(153,153,153,.2);border-radius:5px}
+.experience__row-points{list-style:none}
+.experience__row-points li{position:relative;padding-left:2.2rem;font-size:1.8rem;color:grey;line-height:1.7;margin-bottom:1rem}
+.experience__row-points li::before{content:"";position:absolute;left:0;top:1.15rem;width:.8rem;height:.8rem;border-radius:50%;background:#0062b9}
+.experience__tags{margin-top:1.5rem}
+.experience__tags .skills__skill{font-size:1.4rem;padding:.7rem 1.4rem}
+.projects__row-content .btn+.btn{margin-top:1.5rem}
+@media only screen and (max-width:56.25em){.experience__row{grid-template-columns:1fr;grid-gap:2rem}}
